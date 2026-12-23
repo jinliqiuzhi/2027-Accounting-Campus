@@ -1,7 +1,593 @@
 {
-  "updated": "2026-12-22",
-  "from": "2026-11-23",
+  "updated": "2026-12-23",
+  "from": "2026-11-24",
   "jobs": [
+    {
+      "id": 1220052,
+      "title": "财务会计",
+      "company": "北京环境特性研究所",
+      "brand": "北京环境特性研究所",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232552996620208273",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": "会计",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 20000,
+      "salary_max": 25000,
+      "skills": [],
+      "posted_at": "2026-12-22T07:26:13",
+      "first_seen_at": "2026-12-22T19:23:26.833188",
+      "last_seen_at": "2026-12-22T19:24:11.959119"
+    },
+    {
+      "id": 1219681,
+      "title": "财务会计",
+      "company": "北京环境特性研究所",
+      "brand": "北京环境特性研究所",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232552996620208273",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": "会计",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 20000,
+      "salary_max": 25000,
+      "skills": [],
+      "posted_at": "2026-12-22T07:26:13",
+      "first_seen_at": "2026-12-22T19:07:02.115617",
+      "last_seen_at": "2026-12-22T20:03:18.622353"
+    },
+    {
+      "id": 1220086,
+      "title": "审计岗",
+      "company": "中国国际医药卫生有限公司",
+      "brand": "中国国际医药卫生",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232550761425275028",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": "审计",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "经济学",
+        "会计学",
+        "财务管理",
+        "审计学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "审计、经济学、会计学、财务管理等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语CET-6及以上",
+        "常用office办公软件",
+        "财务软件操作"
+      ],
+      "posted_at": "2026-12-22T07:03:21",
+      "first_seen_at": "2026-12-22T19:25:27.102153",
+      "last_seen_at": "2026-12-22T19:26:21.630532"
+    },
+    {
+      "id": 1220026,
+      "title": "审计岗",
+      "company": "中国国际医药卫生有限公司",
+      "brand": "中国国际医药卫生",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232550761425275028",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": "审计",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "经济学",
+        "会计学",
+        "财务管理",
+        "审计学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "审计、经济学、会计学、财务管理等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语CET-6及以上",
+        "常用office办公软件",
+        "财务软件操作"
+      ],
+      "posted_at": "2026-12-22T07:03:21",
+      "first_seen_at": "2026-12-22T19:22:15.872487",
+      "last_seen_at": "2026-12-22T19:23:26.533201"
+    },
+    {
+      "id": 1219980,
+      "title": "会计核算岗(001692)",
+      "company": "中化学数科（北京）电子商务科技有限公司",
+      "brand": "中化学数科电子商务科技",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232523814246811792",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": "总账会计",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "会计学",
+        "财务管理"
+      ],
+      "graduation_requirement": "面向应届毕业生，本科及以上学历，会计学、财务管理、税务等相关专业",
+      "major_requirement": "会计学、财务管理、税务等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 11000,
+      "salary_max": 14000,
+      "skills": [
+        "会计核算基础知识",
+        "企业会计准则",
+        "财务系统",
+        "Office等办公软件",
+        "业财沟通",
+        "档案管理",
+        "基础风险识别能力"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:19:51.901227",
+      "last_seen_at": "2026-12-22T19:34:17.721506"
+    },
+    {
+      "id": 1219970,
+      "title": "财务管理岗",
+      "company": "中建四局绿色建筑科技（广东）有限公司",
+      "brand": "中建四局绿色建筑科技",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232557618793547926",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "财政学",
+        "会计学",
+        "财务管理",
+        "审计学"
+      ],
+      "graduation_requirement": "2027届统招本科及以上学历应届毕业生；国内重点高校、传统建筑强校、全球知名院校。",
+      "major_requirement": "专业要求：会计学、财务管理、审计学、财政学等财务相关专业",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 8500,
+      "skills": [
+        "英语四级以上",
+        "英语六级以上水平"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:19:51.901227",
+      "last_seen_at": "2026-12-22T19:40:25.519153"
+    },
+    {
+      "id": 1219667,
+      "title": "会计核算岗(001692)",
+      "company": "中化学数科（北京）电子商务科技有限公司",
+      "brand": "中化学数科电子商务科技",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232523814246811792",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": "总账会计",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [
+        "会计学",
+        "财务管理"
+      ],
+      "graduation_requirement": "面向应届毕业生",
+      "major_requirement": "会计学、财务管理、税务等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 11000,
+      "salary_max": 14000,
+      "skills": [
+        "会计核算基础知识",
+        "企业会计准则",
+        "财务系统",
+        "Office等办公软件",
+        "业财沟通",
+        "档案管理",
+        "基础风险识别能力"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:06:30.610643",
+      "last_seen_at": "2026-12-22T19:07:20.991029"
+    },
+    {
+      "id": 1219657,
+      "title": "财务管理岗",
+      "company": "中建四局绿色建筑科技（广东）有限公司",
+      "brand": "中建四局绿色建筑科技",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232557618793547926",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [
+        "财政学",
+        "会计学",
+        "财务管理",
+        "审计学"
+      ],
+      "graduation_requirement": "学历及院校：2027届统招本科及以上学历应届毕业生；国内重点高校、传统建筑强校、全球知名院校。",
+      "major_requirement": "专业要求：会计学、财务管理、审计学、财政学等财务相关专业",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 8500,
+      "skills": [
+        "英语四级以上",
+        "英语六级以上"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:06:18.808251",
+      "last_seen_at": "2026-12-22T20:05:28.173444"
+    },
+    {
+      "id": 1220073,
+      "title": "财务管理",
+      "company": "商丘中电环保发电有限公司",
+      "brand": "商丘中电环保发电",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232430115726821511",
+      "status": "open",
+      "cities": [
+        "商丘"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "商丘"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": "财务经理/主管",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 10000,
+      "skills": [],
+      "posted_at": "2026-12-21T11:01:01",
+      "first_seen_at": "2026-12-22T19:24:50.996425",
+      "last_seen_at": "2026-12-22T19:27:18.512244"
+    },
+    {
+      "id": 1220022,
+      "title": "财务管理",
+      "company": "商丘中电环保发电有限公司",
+      "brand": "商丘中电环保发电",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232430115726821511",
+      "status": "open",
+      "cities": [
+        "商丘"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "商丘"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": "财务经理/主管",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 10000,
+      "skills": [],
+      "posted_at": "2026-12-21T11:01:01",
+      "first_seen_at": "2026-12-22T19:21:46.044380",
+      "last_seen_at": "2026-12-22T19:23:13.271417"
+    },
+    {
+      "id": 1219994,
+      "title": "财务管理",
+      "company": "商丘中电环保发电有限公司",
+      "brand": "商丘中电环保发电",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232430115726821511",
+      "status": "open",
+      "cities": [
+        "商丘"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "商丘"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 10000,
+      "skills": [],
+      "posted_at": "2026-12-21T11:01:01",
+      "first_seen_at": "2026-12-22T19:19:51.901227",
+      "last_seen_at": "2026-12-22T19:21:07.976829"
+    },
     {
       "id": 1218026,
       "title": "会计(J10629)",
@@ -59,14 +645,14 @@
       ],
       "posted_at": "2026-12-21T08:29:27",
       "first_seen_at": "2026-12-21T19:45:21.557017",
-      "last_seen_at": "2026-12-21T19:46:21.341100"
+      "last_seen_at": "2026-12-22T20:03:23.337322"
     },
     {
       "id": 1217325,
       "title": "审计专员",
       "company": "中国电子系统工程第二建设有限公司",
       "brand": "中国电子系统工程第二建设",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3gi2xr4u3RXa13hRCx4newgv.png",
       "company_tags": [
         "soe"
       ],
@@ -118,7 +704,7 @@
       ],
       "posted_at": "2026-12-21T07:55:54",
       "first_seen_at": "2026-12-21T19:06:51.462016",
-      "last_seen_at": "2026-12-21T20:32:17.764105"
+      "last_seen_at": "2026-12-22T19:06:34.153735"
     },
     {
       "id": 1218863,
@@ -165,7 +751,7 @@
       "skills": [],
       "posted_at": "2026-12-21T03:53:22",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T21:19:06.823255"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1217772,
@@ -222,7 +808,7 @@
       "skills": [],
       "posted_at": "2026-12-21T03:07:18",
       "first_seen_at": "2026-12-21T19:24:56.844609",
-      "last_seen_at": "2026-12-21T19:37:17.256200"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1217698,
@@ -271,7 +857,7 @@
       "skills": [],
       "posted_at": "2026-12-21T03:07:18",
       "first_seen_at": "2026-12-21T19:21:42.334429",
-      "last_seen_at": "2026-12-21T19:44:38.341450"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1217776,
@@ -324,7 +910,7 @@
       "skills": [],
       "posted_at": "2026-12-21T01:00:00",
       "first_seen_at": "2026-12-21T19:24:56.844609",
-      "last_seen_at": "2026-12-21T19:37:14.304030"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1217702,
@@ -377,7 +963,7 @@
       "skills": [],
       "posted_at": "2026-12-21T01:00:00",
       "first_seen_at": "2026-12-21T19:21:42.334429",
-      "last_seen_at": "2026-12-21T19:43:18.900161"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1219056,
@@ -429,7 +1015,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T21:04:08.501221"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1218839,
@@ -479,7 +1065,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T20:57:14.397650"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1218838,
@@ -529,7 +1115,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T20:57:15.144854"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1218837,
@@ -581,7 +1167,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T20:57:19.563257"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1217771,
@@ -628,14 +1214,14 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:24:56.844609",
-      "last_seen_at": "2026-12-21T19:38:07.919663"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1217769,
       "title": "审计岗",
       "company": "国电投绿能国际有限公司",
       "brand": "国电投绿能国际",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ht6xy1UPw3l2c4Phx2sGGAI.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
       "company_tags": [
         "soe"
       ],
@@ -687,7 +1273,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:24:56.844609",
-      "last_seen_at": "2026-12-21T19:38:31.218395"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1217697,
@@ -734,14 +1320,14 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:21:42.334429",
-      "last_seen_at": "2026-12-21T19:43:16.017964"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1217695,
       "title": "审计岗",
       "company": "国电投绿能国际有限公司",
       "brand": "国电投绿能国际",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ht6xy1UPw3l2c4Phx2sGGAI.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
       "company_tags": [
         "soe"
       ],
@@ -793,7 +1379,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:21:42.334429",
-      "last_seen_at": "2026-12-21T19:44:22.441594"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1217615,
@@ -855,7 +1441,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:19:40.928312",
-      "last_seen_at": "2026-12-21T19:55:25.488791"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1217335,
@@ -908,14 +1494,14 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:56.378098",
-      "last_seen_at": "2026-12-21T20:32:15.427673"
+      "last_seen_at": "2026-12-22T19:06:48.871189"
     },
     {
       "id": 1217292,
       "title": "财务管理岗",
       "company": "中远海运（广州）有限公司",
       "brand": "中远海运",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "soe"
       ],
@@ -965,7 +1551,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-21T20:34:18.316166"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1217270,
@@ -1018,7 +1604,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-21T21:27:10.873059"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1215939,
@@ -1074,7 +1660,7 @@
       ],
       "posted_at": "2026-12-18T08:32:16",
       "first_seen_at": "2026-12-18T20:15:31.559681",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1215940,
@@ -1130,14 +1716,14 @@
       ],
       "posted_at": "2026-12-18T08:31:47",
       "first_seen_at": "2026-12-18T20:15:31.559681",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1215173,
       "title": "收入成本管理岗(000739)",
       "company": "中国天辰工程有限公司",
       "brand": "中国天辰工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/aE5eQqYwUEdXOBP2IhJqB.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2zUmU71d4HmUDPkPySjfmy.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=231973161824946319",
       "status": "open",
@@ -1185,14 +1771,14 @@
       ],
       "posted_at": "2026-12-18T07:25:59",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-21T19:06:49.544489"
+      "last_seen_at": "2026-12-22T19:06:30.610643"
     },
     {
       "id": 1215219,
       "title": "白山-财务管理岗（2027）",
       "company": "太保财险",
       "brand": "太保财险",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2nNaMCclxFq1ARpbX1iIw5U.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1JA8JM32y2YwcCImX5hSVY.png",
       "company_tags": [
         "soe"
       ],
@@ -1243,7 +1829,7 @@
       ],
       "posted_at": "2026-12-18T07:22:28",
       "first_seen_at": "2026-12-18T19:10:16.922376",
-      "last_seen_at": "2026-12-21T19:12:06.042003"
+      "last_seen_at": "2026-12-22T19:11:10.437317"
     },
     {
       "id": 1218916,
@@ -1294,7 +1880,7 @@
       ],
       "posted_at": "2026-12-18T03:28:27",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T21:17:19.503154"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1216291,
@@ -1360,7 +1946,7 @@
       ],
       "posted_at": "2026-12-18T03:26:20",
       "first_seen_at": "2026-12-18T20:56:22.032278",
-      "last_seen_at": "2026-12-21T20:50:43.643004"
+      "last_seen_at": "2026-12-22T20:58:23.501003"
     },
     {
       "id": 1215452,
@@ -1416,7 +2002,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:23:58.212741",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1215450,
@@ -1466,7 +2052,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:23:58.212741",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1215366,
@@ -1522,7 +2108,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:21:38.845127",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1215364,
@@ -1572,7 +2158,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:21:38.845127",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1215334,
@@ -1622,7 +2208,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:19:33.233823",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1215147,
@@ -1679,7 +2265,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:06:40.458132",
-      "last_seen_at": "2026-12-21T19:06:56.378098"
+      "last_seen_at": "2026-12-22T19:06:48.871189"
     },
     {
       "id": 1215140,
@@ -1735,7 +2321,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:06:40.458132",
-      "last_seen_at": "2026-12-21T19:06:56.378098"
+      "last_seen_at": "2026-12-22T19:06:48.871189"
     },
     {
       "id": 1215123,
@@ -1791,7 +2377,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:05:58.256159",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1215116,
@@ -1847,7 +2433,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:05:58.256159",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1215331,
@@ -1905,7 +2491,7 @@
       "skills": [],
       "posted_at": "2026-12-17T11:34:54",
       "first_seen_at": "2026-12-18T19:19:33.233823",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1215203,
@@ -1963,7 +2549,7 @@
       "skills": [],
       "posted_at": "2026-12-17T11:34:54",
       "first_seen_at": "2026-12-18T19:08:00.558903",
-      "last_seen_at": "2026-12-21T19:07:04.890131"
+      "last_seen_at": "2026-12-22T19:07:45.167117"
     },
     {
       "id": 1213163,
@@ -2016,14 +2602,14 @@
       ],
       "posted_at": "2026-12-17T03:10:14",
       "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-21T19:06:27.095278"
+      "last_seen_at": "2026-12-22T19:05:47.555468"
     },
     {
       "id": 1214912,
       "title": "会计",
       "company": "上海迅邦投资有限公司",
       "brand": "上海迅邦投资",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/284cMY3AGVyLxMfiW1kazXl.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3oefGG2Ry35z4zsqeL1G4wPT.png",
       "company_tags": [
         "soe"
       ],
@@ -2072,7 +2658,7 @@
       ],
       "posted_at": "2026-12-17T01:55:15",
       "first_seen_at": "2026-12-17T21:56:21.312978",
-      "last_seen_at": "2026-12-21T22:06:22.355599"
+      "last_seen_at": "2026-12-22T22:04:39.284739"
     },
     {
       "id": 1213167,
@@ -2124,7 +2710,7 @@
       ],
       "posted_at": "2026-12-17T00:40:01",
       "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-21T19:06:27.095278"
+      "last_seen_at": "2026-12-22T19:05:47.555468"
     },
     {
       "id": 1213665,
@@ -2181,7 +2767,7 @@
       ],
       "posted_at": "2026-12-17T00:37:22",
       "first_seen_at": "2026-12-17T19:23:05.622562",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1213620,
@@ -2238,7 +2824,7 @@
       ],
       "posted_at": "2026-12-17T00:37:22",
       "first_seen_at": "2026-12-17T19:20:44.698512",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1213582,
@@ -2297,7 +2883,7 @@
       ],
       "posted_at": "2026-12-17T00:37:22",
       "first_seen_at": "2026-12-17T19:19:22.992252",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1215445,
@@ -2352,7 +2938,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-18T19:23:58.212741",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1215359,
@@ -2406,14 +2992,14 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-18T19:21:38.845127",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1213666,
       "title": "财务管理",
       "company": "霸州中电环保发电有限公司",
       "brand": "霸州中电环保发电",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
       "company_tags": [
         "soe"
       ],
@@ -2456,14 +3042,14 @@
       "skills": [],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:23:05.622562",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1213656,
       "title": "财务会计岗",
       "company": "国电投（苏州）共享服务有限公司",
       "brand": "国电投共享服务",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
       "company_tags": [
         "soe"
       ],
@@ -2513,14 +3099,14 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:23:05.622562",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1213621,
       "title": "财务管理",
       "company": "霸州中电环保发电有限公司",
       "brand": "霸州中电环保发电",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
       "company_tags": [
         "soe"
       ],
@@ -2563,14 +3149,14 @@
       "skills": [],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:20:44.698512",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1213612,
       "title": "财务会计岗",
       "company": "国电投（苏州）共享服务有限公司",
       "brand": "国电投共享服务",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
       "company_tags": [
         "soe"
       ],
@@ -2620,14 +3206,14 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:20:44.698512",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1213583,
       "title": "财务管理",
       "company": "霸州中电环保发电有限公司",
       "brand": "霸州中电环保发电",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
       "company_tags": [
         "listed"
       ],
@@ -2670,7 +3256,7 @@
       "skills": [],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:19:22.992252",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1213177,
@@ -2731,7 +3317,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:06:21.238703",
-      "last_seen_at": "2026-12-21T19:07:10.902003"
+      "last_seen_at": "2026-12-22T19:07:02.115617"
     },
     {
       "id": 1211873,
@@ -2782,14 +3368,14 @@
       ],
       "posted_at": "2026-12-16T10:20:28",
       "first_seen_at": "2026-12-16T20:05:19.492707",
-      "last_seen_at": "2026-12-21T20:36:47.319782"
+      "last_seen_at": "2026-12-22T20:50:49.857124"
     },
     {
       "id": 1212948,
       "title": "G-价值工程师(J12733)",
       "company": "潍柴动力",
       "brand": "潍柴动力",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4aG03Q1XRWoe1Cesm81NNQco.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3IRlPd1YYEZB2aoOO31baExE.png",
       "company_tags": [
         "listed"
       ],
@@ -2842,14 +3428,14 @@
       ],
       "posted_at": "2026-12-16T09:21:43",
       "first_seen_at": "2026-12-16T22:14:20.355945",
-      "last_seen_at": "2026-12-21T22:14:20.116503"
+      "last_seen_at": "2026-12-22T22:13:17.458593"
     },
     {
       "id": 1212225,
       "title": "2027级管理培训生（财务类）",
       "company": "民生人寿保险股份有限公司",
       "brand": "民生人寿保险",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2l9z1c3DCBRB3sBV2E1zqYXE.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4eNhNG3MrVvR3fjCg54lZdMk.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=231675737067750693",
       "status": "open",
@@ -2899,14 +3485,14 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1212222,
       "title": "2027级管理培训生（监察审计类）",
       "company": "民生人寿保险股份有限公司",
       "brand": "民生人寿保险",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2l9z1c3DCBRB3sBV2E1zqYXE.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4eNhNG3MrVvR3fjCg54lZdMk.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=231675737118082341",
       "status": "open",
@@ -2959,14 +3545,14 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1212894,
       "title": "其他岗",
       "company": "兵器工业卫生研究所",
       "brand": "兵器工业卫生研究所",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/284cMY3AGVyLxMfiW1kazXl.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3oefGG2Ry35z4zsqeL1G4wPT.png",
       "company_tags": [
         "soe"
       ],
@@ -3015,7 +3601,7 @@
       ],
       "posted_at": "2026-12-16T08:09:01",
       "first_seen_at": "2026-12-16T22:00:24.810350",
-      "last_seen_at": "2026-12-21T22:06:22.355599"
+      "last_seen_at": "2026-12-22T22:04:39.284739"
     },
     {
       "id": 1211876,
@@ -3069,7 +3655,7 @@
       "skills": [],
       "posted_at": "2026-12-16T07:01:46",
       "first_seen_at": "2026-12-16T20:05:19.492707",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1212938,
@@ -3130,14 +3716,14 @@
       ],
       "posted_at": "2026-12-16T03:07:09",
       "first_seen_at": "2026-12-16T22:12:37.894901",
-      "last_seen_at": "2026-12-21T22:16:27.600740"
+      "last_seen_at": "2026-12-22T22:14:29.405531"
     },
     {
       "id": 1212231,
       "title": "财务会计",
       "company": "上海市浦东盐业有限公司",
       "brand": "上海市浦东盐业",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1NC7vA3mZON82eccVB444Lb9.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=231651967259116833",
       "status": "open",
@@ -3182,7 +3768,7 @@
       "skills": [],
       "posted_at": "2026-12-16T03:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1211460,
@@ -3232,7 +3818,7 @@
       "skills": [],
       "posted_at": "2026-12-16T02:00:00",
       "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1211417,
@@ -3282,7 +3868,7 @@
       "skills": [],
       "posted_at": "2026-12-16T02:00:00",
       "first_seen_at": "2026-12-16T19:21:29.408607",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1211367,
@@ -3332,7 +3918,7 @@
       "skills": [],
       "posted_at": "2026-12-16T02:00:00",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1213657,
@@ -3382,7 +3968,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-17T19:23:05.622562",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1213613,
@@ -3432,7 +4018,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-17T19:20:44.698512",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1211469,
@@ -3486,7 +4072,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-21T21:33:07.003654"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1211426,
@@ -3540,67 +4126,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:21:29.408607",
-      "last_seen_at": "2026-12-21T21:33:09.938786"
-    },
-    {
-      "id": 1211379,
-      "title": "会计核算岗(001692)",
-      "company": "中化学数智科技有限公司",
-      "brand": "中化学数智科技",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231652106543564065",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "总账会计",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "会计学",
-        "财务管理"
-      ],
-      "graduation_requirement": "面向应届毕业生，本科及以上学历，会计学、财务管理、税务等相关专业",
-      "major_requirement": "会计学、财务管理、税务等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 11000,
-      "salary_max": 13000,
-      "skills": [
-        "会计核算基础知识",
-        "企业会计准则",
-        "财务系统",
-        "Office等办公软件",
-        "业财沟通",
-        "档案管理",
-        "基础风险识别能力"
-      ],
-      "posted_at": "2026-12-15T16:00:00",
-      "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1211370,
@@ -3654,65 +4180,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-21T21:33:04.080864"
-    },
-    {
-      "id": 1211191,
-      "title": "会计核算岗(001692)",
-      "company": "中化学数智科技有限公司",
-      "brand": "中化学数智科技",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231652106543564065",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "会计",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "会计学",
-        "财务管理"
-      ],
-      "graduation_requirement": "面向应届毕业生，本科及以上学历，会计学、财务管理、税务等相关专业；",
-      "major_requirement": "会计学、财务管理、税务等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 11000,
-      "salary_max": 13000,
-      "skills": [
-        "会计核算基础知识",
-        "企业会计准则",
-        "财务系统",
-        "Office等办公软件",
-        "业财沟通",
-        "档案管理",
-        "基础风险识别能力"
-      ],
-      "posted_at": "2026-12-15T16:00:00",
-      "first_seen_at": "2026-12-16T19:07:08.486417",
-      "last_seen_at": "2026-12-21T19:06:49.544489"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1211878,
@@ -3771,7 +4239,7 @@
       ],
       "posted_at": "2026-12-15T11:34:57",
       "first_seen_at": "2026-12-16T20:05:19.492707",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1211880,
@@ -3830,7 +4298,7 @@
       ],
       "posted_at": "2026-12-15T11:31:28",
       "first_seen_at": "2026-12-16T20:05:19.492707",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1209277,
@@ -3879,7 +4347,7 @@
       "skills": [],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-21T19:23:11.992759"
+      "last_seen_at": "2026-12-22T19:23:14.021434"
     },
     {
       "id": 1209258,
@@ -3937,14 +4405,14 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-21T19:23:11.992759"
+      "last_seen_at": "2026-12-22T19:23:14.021434"
     },
     {
       "id": 1209785,
       "title": "2027届校招中交轨道事业部财务管理岗(J49532)",
       "company": "中国交通建设股份有限公司轨道交通分公司",
       "brand": "中国交通建设股份有限公司轨道交通分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Rb9Nj1qiVxT2XcE4U3OtsWw.png",
       "company_tags": [
         "soe",
         "listed"
@@ -3989,7 +4457,7 @@
       ],
       "posted_at": "2026-12-15T06:44:35",
       "first_seen_at": "2026-12-15T20:17:07.463398",
-      "last_seen_at": "2026-12-21T20:05:35.813287"
+      "last_seen_at": "2026-12-22T20:21:27.917643"
     },
     {
       "id": 1209388,
@@ -4039,7 +4507,7 @@
       "skills": [],
       "posted_at": "2026-12-15T00:00:00",
       "first_seen_at": "2026-12-15T19:10:18.499071",
-      "last_seen_at": "2026-12-21T21:34:15.614579"
+      "last_seen_at": "2026-12-22T19:46:02.689355"
     },
     {
       "id": 1210468,
@@ -4087,7 +4555,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1208628,
@@ -4142,14 +4610,14 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:07:57.292978",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1206606,
       "title": "财税管理岗（校招）",
       "company": "中电科技国际贸易有限公司",
       "brand": "中国电科",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/t8Pjh2d6wSSbK5SS2npjoF.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/krPbQ1Jqq9j2qjT1k1FP6nu.png",
       "company_tags": [
         "listed"
       ],
@@ -4196,14 +4664,14 @@
       ],
       "posted_at": "2026-12-14T10:12:46",
       "first_seen_at": "2026-12-14T19:19:30.984749",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1206298,
       "title": "财税管理岗（校招）",
       "company": "中电科技国际贸易有限公司",
       "brand": "中国电科",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/t8Pjh2d6wSSbK5SS2npjoF.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/krPbQ1Jqq9j2qjT1k1FP6nu.png",
       "company_tags": [
         "soe"
       ],
@@ -4250,14 +4718,14 @@
       ],
       "posted_at": "2026-12-14T10:12:46",
       "first_seen_at": "2026-12-14T19:06:28.094159",
-      "last_seen_at": "2026-12-21T19:07:04.890131"
+      "last_seen_at": "2026-12-22T19:07:45.167117"
     },
     {
       "id": 1208015,
       "title": "管理会计（南宁）",
       "company": "中国电信南宁分公司",
       "brand": "中国电信南宁分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -4305,14 +4773,14 @@
       ],
       "posted_at": "2026-12-14T08:34:51",
       "first_seen_at": "2026-12-14T21:16:40.102624",
-      "last_seen_at": "2026-12-21T20:37:16.176642"
+      "last_seen_at": "2026-12-22T20:44:46.028275"
     },
     {
       "id": 1206920,
       "title": "管理会计（南宁）",
       "company": "中国电信南宁分公司",
       "brand": "中国电信南宁分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -4365,7 +4833,7 @@
       ],
       "posted_at": "2026-12-14T08:34:51",
       "first_seen_at": "2026-12-14T19:27:22.752658",
-      "last_seen_at": "2026-12-21T19:09:59.368001"
+      "last_seen_at": "2026-12-22T19:29:00.072181"
     },
     {
       "id": 1206205,
@@ -4423,7 +4891,7 @@
       ],
       "posted_at": "2026-12-14T07:14:00",
       "first_seen_at": "2026-12-14T19:01:55.158956",
-      "last_seen_at": "2026-12-21T19:02:28.207915"
+      "last_seen_at": "2026-12-22T19:02:26.041923"
     },
     {
       "id": 1208017,
@@ -4476,14 +4944,14 @@
       ],
       "posted_at": "2026-12-14T02:38:06",
       "first_seen_at": "2026-12-14T21:16:40.102624",
-      "last_seen_at": "2026-12-21T20:37:16.176642"
+      "last_seen_at": "2026-12-22T20:44:46.028275"
     },
     {
       "id": 1206921,
       "title": "财务管理（钦州）",
       "company": "中国电信钦州分公司",
       "brand": "中国电信钦州分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -4535,7 +5003,7 @@
       ],
       "posted_at": "2026-12-14T02:38:06",
       "first_seen_at": "2026-12-14T19:27:22.752658",
-      "last_seen_at": "2026-12-21T19:09:59.368001"
+      "last_seen_at": "2026-12-22T19:29:00.072181"
     },
     {
       "id": 1206367,
@@ -4589,14 +5057,14 @@
       "skills": [],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:12:58.403640",
-      "last_seen_at": "2026-12-21T19:13:08.122422"
+      "last_seen_at": "2026-12-22T19:13:06.965699"
     },
     {
       "id": 1206313,
       "title": "财务管理岗（2027校园招聘）",
       "company": "深圳海外装饰工程有限公司",
       "brand": "深圳海外装饰工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49HVio4pcLdJ1UNqVE1Q6KG5.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=231402612061115572",
       "status": "open",
@@ -4635,7 +5103,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:07:17.030348",
-      "last_seen_at": "2026-12-21T19:06:44.071405"
+      "last_seen_at": "2026-12-22T19:06:18.808251"
     },
     {
       "id": 1206309,
@@ -4679,7 +5147,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:07:17.030348",
-      "last_seen_at": "2026-12-21T19:06:44.071405"
+      "last_seen_at": "2026-12-22T19:06:18.808251"
     },
     {
       "id": 1206294,
@@ -4732,7 +5200,7 @@
       "skills": [],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:06:03.368942",
-      "last_seen_at": "2026-12-21T19:07:10.902003"
+      "last_seen_at": "2026-12-22T19:07:02.115617"
     },
     {
       "id": 1206284,
@@ -4781,7 +5249,7 @@
       "skills": [],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:05:35.716767",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1206136,
@@ -4841,14 +5309,14 @@
       ],
       "posted_at": "2026-12-13T10:24:32",
       "first_seen_at": "2026-12-13T21:09:05.778242",
-      "last_seen_at": "2026-12-21T20:51:17.490931"
+      "last_seen_at": "2026-12-22T21:00:25.422099"
     },
     {
       "id": 1205515,
       "title": "财务管理（百色）",
       "company": "中国电信百色分公司",
       "brand": "中国电信百色分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -4896,14 +5364,14 @@
       ],
       "posted_at": "2026-12-11T03:58:56",
       "first_seen_at": "2026-12-11T21:27:57.031606",
-      "last_seen_at": "2026-12-21T20:37:16.176642"
+      "last_seen_at": "2026-12-22T20:44:46.028275"
     },
     {
       "id": 1204226,
       "title": "财务管理（百色）",
       "company": "中国电信百色分公司",
       "brand": "中国电信百色分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -4955,14 +5423,14 @@
       ],
       "posted_at": "2026-12-11T03:58:56",
       "first_seen_at": "2026-12-11T19:27:11.875853",
-      "last_seen_at": "2026-12-21T19:09:59.368001"
+      "last_seen_at": "2026-12-22T19:29:00.072181"
     },
     {
       "id": 1205516,
       "title": "财务管理（河池）",
       "company": "中国电信河池分公司",
       "brand": "中国电信河池分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -5008,14 +5476,14 @@
       ],
       "posted_at": "2026-12-11T03:32:57",
       "first_seen_at": "2026-12-11T21:27:57.031606",
-      "last_seen_at": "2026-12-21T20:37:16.176642"
+      "last_seen_at": "2026-12-22T20:44:46.028275"
     },
     {
       "id": 1204228,
       "title": "财务管理（河池）",
       "company": "中国电信河池分公司",
       "brand": "中国电信河池分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -5067,14 +5535,14 @@
       ],
       "posted_at": "2026-12-11T03:32:57",
       "first_seen_at": "2026-12-11T19:27:11.875853",
-      "last_seen_at": "2026-12-21T19:09:59.368001"
+      "last_seen_at": "2026-12-22T19:29:00.072181"
     },
     {
       "id": 1204188,
       "title": "【2027秋招】总账会计",
       "company": "莉莉丝",
       "brand": "莉莉丝",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fGSXLcUAcv6zCfUvH9Km.png",
       "company_tags": [
         "unicorn"
       ],
@@ -5131,14 +5599,14 @@
       ],
       "posted_at": "2026-12-10T22:32:28.418000",
       "first_seen_at": "2026-12-11T19:26:57.189344",
-      "last_seen_at": "2026-12-21T19:21:29.056113"
+      "last_seen_at": "2026-12-22T19:19:35.736295"
     },
     {
       "id": 1204419,
       "title": "财务会计员（2027届启航人才）",
       "company": "广东省机场管理集团有限公司揭阳潮汕机场公司",
       "brand": "广东省机场管理集团有限公司揭阳潮汕机场公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lAozV3ab1zv4uKue64yd2yH.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1L6N1d3HuAVb2higre2G2IgA.png",
       "company_tags": [],
       "url": "https://gaazp.gdairport.com:10443/web/position?hiretype=school&id=934d47e69afd4b1988f193a669f54298",
       "status": "open",
@@ -5184,7 +5652,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:43:50.946488",
-      "last_seen_at": "2026-12-21T20:48:23.064834"
+      "last_seen_at": "2026-12-22T20:50:24.411047"
     },
     {
       "id": 1203665,
@@ -5243,7 +5711,7 @@
       ],
       "posted_at": "2026-12-10T11:16:35",
       "first_seen_at": "2026-12-11T14:42:56.506742",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1205698,
@@ -5299,7 +5767,7 @@
       ],
       "posted_at": "2026-12-10T10:58:08",
       "first_seen_at": "2026-12-11T23:45:57.729870",
-      "last_seen_at": "2026-12-21T21:44:23.193111"
+      "last_seen_at": "2026-12-22T21:36:23.388913"
     },
     {
       "id": 1203666,
@@ -5353,7 +5821,7 @@
       "skills": [],
       "posted_at": "2026-12-10T07:47:06",
       "first_seen_at": "2026-12-11T14:42:56.506742",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1203781,
@@ -5412,7 +5880,7 @@
       ],
       "posted_at": "2026-12-10T06:18:41",
       "first_seen_at": "2026-12-11T17:21:57.307094",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1203592,
@@ -5468,7 +5936,7 @@
       ],
       "posted_at": "2026-12-10T06:17:01",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1204255,
@@ -5510,7 +5978,7 @@
       "skills": [],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-11T19:30:02.600329",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1204254,
@@ -5552,7 +6020,7 @@
       "skills": [],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-11T19:30:02.600329",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1204212,
@@ -5594,7 +6062,7 @@
       "skills": [],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-11T19:28:28.725375",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1204211,
@@ -5636,7 +6104,7 @@
       "skills": [],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-11T19:28:28.725375",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1200021,
@@ -5696,7 +6164,7 @@
       ],
       "posted_at": "2026-12-09T09:55:01",
       "first_seen_at": "2026-12-09T20:14:21.192720",
-      "last_seen_at": "2026-12-21T20:17:00.912833"
+      "last_seen_at": "2026-12-22T20:14:50.469714"
     },
     {
       "id": 1200218,
@@ -5761,7 +6229,7 @@
       ],
       "posted_at": "2026-12-09T06:47:45",
       "first_seen_at": "2026-12-09T20:25:52.379341",
-      "last_seen_at": "2026-12-21T20:42:41.034690"
+      "last_seen_at": "2026-12-22T21:10:27.274499"
     },
     {
       "id": 1198790,
@@ -5813,7 +6281,7 @@
       "skills": [],
       "posted_at": "2026-12-09T06:21:12",
       "first_seen_at": "2026-12-09T19:05:46.354872",
-      "last_seen_at": "2026-12-21T19:07:10.902003"
+      "last_seen_at": "2026-12-22T19:07:02.115617"
     },
     {
       "id": 1200908,
@@ -5870,7 +6338,7 @@
       ],
       "posted_at": "2026-12-09T04:43:05",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1199742,
@@ -5930,7 +6398,7 @@
       ],
       "posted_at": "2026-12-09T03:41:27",
       "first_seen_at": "2026-12-09T19:49:55.194887",
-      "last_seen_at": "2026-12-21T22:20:21.435989"
+      "last_seen_at": "2026-12-22T22:18:38.411226"
     },
     {
       "id": 1200873,
@@ -5988,14 +6456,14 @@
       ],
       "posted_at": "2026-12-09T03:23:33",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1199794,
       "title": "潜翔计划-财务方向",
       "company": "中粮集团有限公司",
       "brand": "中粮",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3s8iaP3j7up93ZbvaAuoGpH.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/D3Z17MHPolcFnZkrLT66.png",
       "company_tags": [
         "soe",
         "listed"
@@ -6047,14 +6515,14 @@
       ],
       "posted_at": "2026-12-09T00:00:00",
       "first_seen_at": "2026-12-09T19:50:27.506335",
-      "last_seen_at": "2026-12-21T19:37:05.672439"
+      "last_seen_at": "2026-12-22T19:29:07.091011"
     },
     {
       "id": 1199457,
       "title": "财务管理岗",
       "company": "北京城建集团有限责任公司",
       "brand": "北京城建集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/VTurj1TSBaH3Mni1h1jyX9d.png",
       "company_tags": [
         "soe"
       ],
@@ -6106,7 +6574,7 @@
       ],
       "posted_at": "2026-12-09T00:00:00",
       "first_seen_at": "2026-12-09T19:30:36.121560",
-      "last_seen_at": "2026-12-21T19:48:56.099963"
+      "last_seen_at": "2026-12-22T19:41:12.846456"
     },
     {
       "id": 1199514,
@@ -6161,7 +6629,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:36:58.266461",
-      "last_seen_at": "2026-12-21T19:27:05.756797"
+      "last_seen_at": "2026-12-22T19:27:06.077505"
     },
     {
       "id": 1199470,
@@ -6218,7 +6686,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:34:57.044859",
-      "last_seen_at": "2026-12-21T19:25:08.450062"
+      "last_seen_at": "2026-12-22T19:25:08.969943"
     },
     {
       "id": 1199469,
@@ -6274,7 +6742,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:34:57.044859",
-      "last_seen_at": "2026-12-21T19:25:08.450062"
+      "last_seen_at": "2026-12-22T19:25:08.969943"
     },
     {
       "id": 1199387,
@@ -6326,7 +6794,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:32:31.825794",
-      "last_seen_at": "2026-12-21T19:25:26.327494"
+      "last_seen_at": "2026-12-22T19:25:27.102153"
     },
     {
       "id": 1199305,
@@ -6384,7 +6852,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:30:36.370673",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1199282,
@@ -6437,7 +6905,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:29:27.392063",
-      "last_seen_at": "2026-12-21T19:22:13.979718"
+      "last_seen_at": "2026-12-22T19:22:15.872487"
     },
     {
       "id": 1199264,
@@ -6496,7 +6964,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:29:12.312644",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1198779,
@@ -6553,7 +7021,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:05:22.289758",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1200886,
@@ -6617,191 +7085,14 @@
       ],
       "posted_at": "2026-12-08T14:45:25",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
-    },
-    {
-      "id": 1202890,
-      "title": "河南资本资管公司-河南国创智慧城市运营管理有限公司-财务会计岗",
-      "company": "河南国有资本运营集团有限公司",
-      "brand": "河南国有资本运营集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2nQJyo1MuYWAPSppb3wEAmn.webp",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=230414724871750575",
-      "status": "open",
-      "cities": [
-        "郑州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "郑州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "会计",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "税收学",
-        "会计学",
-        "财务管理",
-        "审计学",
-        "财务会计教育"
-      ],
-      "graduation_requirement": "2027年应届毕业生（含毕业两年内未落实工作单位的择业期毕业生）；",
-      "major_requirement": "硕士研究生及以上学历，会计学、财务管理、审计学、财务会计、税收学；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "财务软件",
-        "日常办公软件",
-        "数据分析能力",
-        "财务数据的处理、加工及报表分析"
-      ],
-      "posted_at": "2026-12-08T10:00:00",
-      "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
-    },
-    {
-      "id": 1202889,
-      "title": "河南资本资管公司-河南国创慧智产业园管理有限公司-财务管理岗",
-      "company": "河南国有资本运营集团有限公司",
-      "brand": "河南国有资本运营集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2nQJyo1MuYWAPSppb3wEAmn.webp",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=230414725593170863",
-      "status": "open",
-      "cities": [
-        "郑州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "郑州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "会计",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "税收学",
-        "会计学",
-        "财务管理",
-        "审计学",
-        "财务会计教育"
-      ],
-      "graduation_requirement": "2027年应届毕业生（含毕业两年内未落实工作单位的择业期毕业生）",
-      "major_requirement": "硕士研究生及以上学历，会计学、财务管理、审计学、财务会计、税收学；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "财务软件与日常办公软件",
-        "数据分析能力",
-        "财务数据的处理、加工及报表分析"
-      ],
-      "posted_at": "2026-12-08T10:00:00",
-      "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
-    },
-    {
-      "id": 1202876,
-      "title": "河南资本集团财务共享中心-费用审核与核算组-费用审核与核算岗",
-      "company": "河南国有资本运营集团有限公司",
-      "brand": "河南国有资本运营集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2nQJyo1MuYWAPSppb3wEAmn.webp",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=230414729955247023",
-      "status": "open",
-      "cities": [
-        "郑州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "郑州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "会计",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "税收学",
-        "会计学",
-        "财务管理",
-        "财务会计教育"
-      ],
-      "graduation_requirement": "2027年应届毕业生（含毕业两年内未落实工作单位的择业期毕业生）；",
-      "major_requirement": "硕士研究生及以上学历，会计学、财务管理、财务会计、税收学；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "财务软件与日常办公软件",
-        "数据分析能力",
-        "财务数据的处理、加工及报表分析"
-      ],
-      "posted_at": "2026-12-08T10:00:00",
-      "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1196388,
       "title": "费用核算会计",
       "company": "春秋航空股份有限公司",
       "brand": "春秋航空",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/9taDizcg2M1qHWmoVS5ON.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2P96IRAhFO83Hhcjh3BVGS0.png",
       "company_tags": [
         "listed"
       ],
@@ -6851,7 +7142,7 @@
       ],
       "posted_at": "2026-12-08T09:29:23",
       "first_seen_at": "2026-12-08T19:04:18.514589",
-      "last_seen_at": "2026-12-21T19:04:48.261838"
+      "last_seen_at": "2026-12-22T19:04:56.580587"
     },
     {
       "id": 1197040,
@@ -6904,7 +7195,7 @@
       "skills": [],
       "posted_at": "2026-12-08T08:42:50",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1196975,
@@ -6959,7 +7250,7 @@
       "skills": [],
       "posted_at": "2026-12-08T08:42:50",
       "first_seen_at": "2026-12-08T19:29:11.868281",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1200014,
@@ -7016,14 +7307,14 @@
       ],
       "posted_at": "2026-12-08T07:29:16",
       "first_seen_at": "2026-12-09T20:13:37.362726",
-      "last_seen_at": "2026-12-21T22:36:36.371074"
+      "last_seen_at": "2026-12-22T22:34:33.701347"
     },
     {
       "id": 1198651,
       "title": "财务管理（玉林）",
       "company": "中国电信玉林分公司",
       "brand": "中国电信玉林分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -7071,14 +7362,14 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T21:27:58.034462",
-      "last_seen_at": "2026-12-21T20:37:16.176642"
+      "last_seen_at": "2026-12-22T20:44:46.028275"
     },
     {
       "id": 1196804,
       "title": "财务管理（玉林）",
       "company": "中国电信玉林分公司",
       "brand": "中国电信玉林分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -7130,14 +7421,14 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T19:24:23.023541",
-      "last_seen_at": "2026-12-21T19:09:59.368001"
+      "last_seen_at": "2026-12-22T19:29:00.072181"
     },
     {
       "id": 1197181,
       "title": "审计风控",
       "company": "云南锡业锡化工材料有限责任公司",
       "brand": "云南锡业锡化工材料",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/I9uaZe5zDh1DHjVxhm33Q.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/27Z05E3jqV114pM7bS2LBWwg.png",
       "company_tags": [
         "listed"
       ],
@@ -7180,7 +7471,7 @@
       "skills": [],
       "posted_at": "2026-12-08T02:31:35",
       "first_seen_at": "2026-12-08T19:35:11.683180",
-      "last_seen_at": "2026-12-21T19:23:23.558929"
+      "last_seen_at": "2026-12-22T19:23:23.316408"
     },
     {
       "id": 1200810,
@@ -7241,14 +7532,14 @@
       ],
       "posted_at": "2026-12-08T01:47:35",
       "first_seen_at": "2026-12-09T21:04:57.290131",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1198100,
       "title": "总部管培生（审计督查）",
       "company": "中国建筑第八工程局有限公司",
       "brand": "中国建筑第八工程局",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230548471361307564",
       "status": "open",
@@ -7293,7 +7584,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1197065,
@@ -7364,7 +7655,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1197064,
@@ -7418,7 +7709,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1197060,
@@ -7466,7 +7757,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1197036,
@@ -7533,7 +7824,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1196999,
@@ -7604,7 +7895,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:29:11.868281",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1196998,
@@ -7658,7 +7949,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:29:11.868281",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1196971,
@@ -7725,14 +8016,14 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:29:11.868281",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1196486,
       "title": "财务专员(000963)",
       "company": "中国成达工程有限公司",
       "brand": "中国成达工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3sNM8GxwwTw3tvZ3R2IjGR0.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42eaPK2SD3O23mMzsO1gQ4Zd.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230483846347363139",
       "status": "open",
@@ -7785,14 +8076,14 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:08:15.529836",
-      "last_seen_at": "2026-12-21T19:06:49.544489"
+      "last_seen_at": "2026-12-22T19:06:30.610643"
     },
     {
       "id": 1194460,
       "title": "27届财务管培生",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -7842,14 +8133,14 @@
       ],
       "posted_at": "2026-12-07T10:35:44",
       "first_seen_at": "2026-12-07T19:16:45.765470",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1210921,
       "title": "菁英计划（财务会计）(J13043)",
       "company": "青岛啤酒",
       "brand": "青岛啤酒",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3neTSm2mOwKdyA0G4ywC9c.png",
       "company_tags": [
         "listed"
       ],
@@ -7895,7 +8186,7 @@
       "skills": [],
       "posted_at": "2026-12-07T10:04:03",
       "first_seen_at": "2026-12-15T22:24:44.233959",
-      "last_seen_at": "2026-12-21T22:20:43.448812"
+      "last_seen_at": "2026-12-22T22:20:21.958941"
     },
     {
       "id": 1195870,
@@ -7953,7 +8244,7 @@
       ],
       "posted_at": "2026-12-07T08:36:50",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1195872,
@@ -8010,7 +8301,7 @@
       ],
       "posted_at": "2026-12-07T08:33:31",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1195842,
@@ -8067,14 +8358,14 @@
       ],
       "posted_at": "2026-12-07T08:02:25",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1195736,
       "title": "出纳",
       "company": "陕建股份",
       "brand": "陕建股份",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1u8l7MpmXuO25QKSO4ilP7G.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3af7tB1F1Nfn36xMI4FP2zj.png",
       "company_tags": [
         "listed"
       ],
@@ -8110,7 +8401,7 @@
       "skills": [],
       "posted_at": "2026-12-07T07:53:00",
       "first_seen_at": "2026-12-07T20:55:22.067718",
-      "last_seen_at": "2026-12-21T20:51:04.740119"
+      "last_seen_at": "2026-12-22T20:58:42.062358"
     },
     {
       "id": 1197056,
@@ -8169,7 +8460,7 @@
       ],
       "posted_at": "2026-12-07T02:50:48",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1196169,
@@ -8221,14 +8512,14 @@
       ],
       "posted_at": "2026-12-07T01:14:13",
       "first_seen_at": "2026-12-07T21:13:14.602130",
-      "last_seen_at": "2026-12-21T20:30:37.256264"
+      "last_seen_at": "2026-12-22T20:44:37.268754"
     },
     {
       "id": 1194678,
       "title": "会计",
       "company": "中建轨道电气化工程有限公司",
       "brand": "中建轨道电气化工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1aF7BG1K61Tt4fL3Oh2gC99A.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [
         "listed"
       ],
@@ -8274,14 +8565,14 @@
       ],
       "posted_at": "2026-12-07T01:08:05",
       "first_seen_at": "2026-12-07T19:26:19.096851",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1194355,
       "title": "会计",
       "company": "中建轨道电气化工程有限公司",
       "brand": "中建轨道电气化工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1aF7BG1K61Tt4fL3Oh2gC99A.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230340584995291995",
       "status": "open",
@@ -8325,14 +8616,14 @@
       ],
       "posted_at": "2026-12-07T01:08:05",
       "first_seen_at": "2026-12-07T19:08:07.049129",
-      "last_seen_at": "2026-12-21T19:06:44.071405"
+      "last_seen_at": "2026-12-22T19:06:18.808251"
     },
     {
       "id": 1195975,
       "title": "国际管培生（财务）",
       "company": "温氏食品集团股份有限公司",
       "brand": "温氏食品集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4bujSwDbLMe2W1A9u21kLXh.png",
       "company_tags": [
         "listed"
       ],
@@ -8388,14 +8679,14 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1194857,
       "title": "账务专员（2027届校招）",
       "company": "南凌科技股份有限公司",
       "brand": "南凌科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3rApM432An0P2lQiqG1GSHQX.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/ufqVl2zOUcI2K4Xr2CExt5.png",
       "company_tags": [
         "listed"
       ],
@@ -8445,14 +8736,14 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:34:39.995922",
-      "last_seen_at": "2026-12-21T19:25:04.753301"
+      "last_seen_at": "2026-12-22T19:36:51.836222"
     },
     {
       "id": 1194642,
       "title": "2027届校招四航局总承包财务管理岗",
       "company": "中交四航局总承包工程公司有限公司",
       "brand": "中交四航局总承包工程公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3M1C144FeiODbQkM03YIzcr.jpg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1NgjOg4CJi9f2ACs7DdJ9mu.png",
       "company_tags": [
         "listed"
       ],
@@ -8493,7 +8784,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:26:19.096851",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1193104,
@@ -8557,14 +8848,14 @@
       ],
       "posted_at": "2026-12-04T17:05:10.493157",
       "first_seen_at": "2026-12-04T20:52:29.823792",
-      "last_seen_at": "2026-12-21T21:36:26.320038"
+      "last_seen_at": "2026-12-22T21:30:26.853549"
     },
     {
       "id": 1194803,
       "title": "财务综合岗",
       "company": "国家电投集团河北电力有限公司",
       "brand": "国家电投集团河北电力",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
       "company_tags": [
         "soe",
         "listed"
@@ -8602,14 +8893,14 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-07T19:30:47.300101",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1194723,
       "title": "财务综合岗",
       "company": "国家电投集团河北电力有限公司",
       "brand": "国家电投集团河北电力",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
       "company_tags": [
         "soe",
         "listed"
@@ -8647,7 +8938,7 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-07T19:29:14.406699",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1194680,
@@ -8714,7 +9005,7 @@
       ],
       "posted_at": "2026-12-04T09:15:31",
       "first_seen_at": "2026-12-07T19:26:19.096851",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1192827,
@@ -8772,7 +9063,7 @@
       ],
       "posted_at": "2026-12-04T08:30:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1192755,
@@ -8826,14 +9117,14 @@
       ],
       "posted_at": "2026-12-04T08:06:48",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1193684,
       "title": "菁英计划（财务会计）(J13042)",
       "company": "青岛啤酒",
       "brand": "青岛啤酒",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3neTSm2mOwKdyA0G4ywC9c.png",
       "company_tags": [
         "listed"
       ],
@@ -8879,7 +9170,7 @@
       "skills": [],
       "posted_at": "2026-12-04T07:55:28",
       "first_seen_at": "2026-12-04T22:04:23.240758",
-      "last_seen_at": "2026-12-21T22:20:43.448812"
+      "last_seen_at": "2026-12-22T22:20:21.958941"
     },
     {
       "id": 1192061,
@@ -8934,7 +9225,7 @@
       ],
       "posted_at": "2026-12-04T02:29:38",
       "first_seen_at": "2026-12-04T19:26:16.574681",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1191854,
@@ -8987,7 +9278,7 @@
       ],
       "posted_at": "2026-12-04T02:29:38",
       "first_seen_at": "2026-12-04T19:11:33.465162",
-      "last_seen_at": "2026-12-21T19:10:01.413366"
+      "last_seen_at": "2026-12-22T19:09:58.582146"
     },
     {
       "id": 1191725,
@@ -9040,14 +9331,14 @@
       ],
       "posted_at": "2026-12-04T02:29:38",
       "first_seen_at": "2026-12-04T19:05:04.130304",
-      "last_seen_at": "2026-12-21T19:05:32.456617"
+      "last_seen_at": "2026-12-22T19:04:56.725019"
     },
     {
       "id": 1193698,
       "title": "国际管培生（财务）",
       "company": "温氏股份",
       "brand": "温氏股份",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4bujSwDbLMe2W1A9u21kLXh.png",
       "company_tags": [
         "listed"
       ],
@@ -9098,69 +9389,14 @@
       ],
       "posted_at": "2026-12-04T00:51:44",
       "first_seen_at": "2026-12-04T22:07:41.827244",
-      "last_seen_at": "2026-12-21T20:59:48.396593"
-    },
-    {
-      "id": 1194330,
-      "title": "财务专员",
-      "company": "北京玻钢院复合材料有限公司",
-      "brand": "北京玻钢院复合材料",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4ud2p34dPu5e1vVi0IAg1qj.ico",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=229952745992356703",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "管理学"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "财经类专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 8000,
-      "salary_max": 13000,
-      "skills": [
-        "会计职称",
-        "财务核算",
-        "管理会计",
-        "成本管理",
-        "财务共享"
-      ],
-      "posted_at": "2026-12-03T16:00:00",
-      "first_seen_at": "2026-12-07T19:07:52.254101",
-      "last_seen_at": "2026-12-21T19:06:27.095278"
+      "last_seen_at": "2026-12-22T20:53:43.848051"
     },
     {
       "id": 1192199,
       "title": "2027届财务培训生",
       "company": "中国—东盟信息港股份有限公司",
       "brand": "中国—东盟信息港",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1P1Owj1w1Tza3m2dwOSZ65Q.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4g5otu2Ac1b41nTKJV1JBGvu.png",
       "company_tags": [
         "soe",
         "unicorn"
@@ -9213,14 +9449,14 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:35:11.880382",
-      "last_seen_at": "2026-12-21T19:25:19.617866"
+      "last_seen_at": "2026-12-22T19:25:20.474530"
     },
     {
       "id": 1192073,
       "title": "中建七局四公司2027校招-财务资金岗",
       "company": "中建七局第四建筑有限公司",
       "brand": "中建七局第四建筑",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lbtBq414Cep2Hthzs1vMbO7.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [
         "listed"
       ],
@@ -9256,7 +9492,7 @@
       "skills": [],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:26:16.574681",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1191890,
@@ -9305,14 +9541,14 @@
       "skills": [],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:13:55.197634",
-      "last_seen_at": "2026-12-21T19:11:12.986056"
+      "last_seen_at": "2026-12-22T19:11:14.813215"
     },
     {
       "id": 1191803,
       "title": "中建七局四公司2027校招-财务资金岗",
       "company": "中建七局第四建筑有限公司",
       "brand": "中建七局第四建筑",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lbtBq414Cep2Hthzs1vMbO7.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=229904616907604817",
       "status": "open",
@@ -9346,14 +9582,14 @@
       "skills": [],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:08:10.239346",
-      "last_seen_at": "2026-12-21T19:06:44.071405"
+      "last_seen_at": "2026-12-22T19:06:18.808251"
     },
     {
       "id": 1189008,
       "title": "会计",
       "company": "中旅投资-中旅投资成都区域公司",
       "brand": "中国旅游集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oelnw3LalAv4BjV0R1r6X3X.jpg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/epIRjJAUAyypJqt3ahHLi.png",
       "company_tags": [
         "soe"
       ],
@@ -9400,14 +9636,14 @@
       ],
       "posted_at": "2026-12-03T08:30:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1191097,
       "title": "营销与服务财经BP专员",
       "company": "徐州徐工环境技术有限公司",
       "brand": "徐州徐工环境技术",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/5tEN64gRRbP1pqmBu41cWCl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4vJlQv1sWUUM2hlMEE1RBJ1b.png",
       "company_tags": [
         "listed"
       ],
@@ -9443,7 +9679,7 @@
       "skills": [],
       "posted_at": "2026-12-03T08:08:41",
       "first_seen_at": "2026-12-03T19:19:46.625979",
-      "last_seen_at": "2026-12-21T20:59:17.174705"
+      "last_seen_at": "2026-12-22T20:53:11.789905"
     },
     {
       "id": 1186632,
@@ -9497,7 +9733,7 @@
       ],
       "posted_at": "2026-12-03T03:11:25",
       "first_seen_at": "2026-12-03T16:55:39.063636",
-      "last_seen_at": "2026-12-21T20:25:55.166046"
+      "last_seen_at": "2026-12-22T20:40:01.689421"
     },
     {
       "id": 1186577,
@@ -9553,7 +9789,7 @@
       ],
       "posted_at": "2026-12-03T03:11:25",
       "first_seen_at": "2026-12-03T16:51:58.390855",
-      "last_seen_at": "2026-12-21T20:03:02.171070"
+      "last_seen_at": "2026-12-22T20:18:59.150598"
     },
     {
       "id": 1186634,
@@ -9607,7 +9843,7 @@
       ],
       "posted_at": "2026-12-03T03:05:32",
       "first_seen_at": "2026-12-03T16:55:39.063636",
-      "last_seen_at": "2026-12-21T20:25:55.166046"
+      "last_seen_at": "2026-12-22T20:40:01.689421"
     },
     {
       "id": 1186581,
@@ -9664,14 +9900,14 @@
       ],
       "posted_at": "2026-12-03T03:05:32",
       "first_seen_at": "2026-12-03T16:51:58.390855",
-      "last_seen_at": "2026-12-21T20:03:02.171070"
+      "last_seen_at": "2026-12-22T20:18:59.150598"
     },
     {
       "id": 1187712,
       "title": "【2027】财务岗（北京）",
       "company": "福田汽车",
       "brand": "福田汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3mNZc413GN23PAMTQ2ZJEMV.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4zn2rr4eeiXl4owOq73JfT5j.png",
       "company_tags": [
         "listed"
       ],
@@ -9724,14 +9960,14 @@
       ],
       "posted_at": "2026-12-03T02:47:53",
       "first_seen_at": "2026-12-03T17:47:37.671545",
-      "last_seen_at": "2026-12-21T21:04:42.369776"
+      "last_seen_at": "2026-12-22T21:14:43.009451"
     },
     {
       "id": 1184370,
       "title": "财务管培生",
       "company": "中材锂膜有限公司",
       "brand": "中材锂膜",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/J2gkH3xD9QW1X4jCzp9dbd.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TBnwW1vM2mh3GTo3t4jPHxS.png",
       "company_tags": [
         "unicorn"
       ],
@@ -9775,7 +10011,7 @@
       "skills": [],
       "posted_at": "2026-12-02T12:30:05",
       "first_seen_at": "2026-12-03T16:08:46.959752",
-      "last_seen_at": "2026-12-21T19:06:27.095278"
+      "last_seen_at": "2026-12-22T19:05:47.555468"
     },
     {
       "id": 1191105,
@@ -9835,7 +10071,7 @@
       ],
       "posted_at": "2026-12-02T10:29:51",
       "first_seen_at": "2026-12-03T19:20:53.115484",
-      "last_seen_at": "2026-12-21T22:14:57.574466"
+      "last_seen_at": "2026-12-22T22:14:44.167245"
     },
     {
       "id": 1190144,
@@ -9898,7 +10134,7 @@
       ],
       "posted_at": "2026-12-02T09:27:40",
       "first_seen_at": "2026-12-03T18:41:03.160245",
-      "last_seen_at": "2026-12-21T21:48:54.553437"
+      "last_seen_at": "2026-12-22T21:42:22.023474"
     },
     {
       "id": 1183844,
@@ -9951,7 +10187,7 @@
       "skills": [],
       "posted_at": "2026-12-02T08:34:31",
       "first_seen_at": "2026-12-03T16:01:45.861153",
-      "last_seen_at": "2026-12-21T19:01:07.403764"
+      "last_seen_at": "2026-12-22T19:01:09.974758"
     },
     {
       "id": 1188591,
@@ -9999,7 +10235,7 @@
       ],
       "posted_at": "2026-12-02T08:30:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1186969,
@@ -10058,14 +10294,14 @@
       ],
       "posted_at": "2026-12-02T06:39:27",
       "first_seen_at": "2026-12-03T17:15:04.791352",
-      "last_seen_at": "2026-12-21T20:30:37.256264"
+      "last_seen_at": "2026-12-22T20:44:37.268754"
     },
     {
       "id": 1196542,
       "title": "资金管理岗HZEXB/管理培训生",
       "company": "中国华润有限",
       "brand": "华润",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3rTbO91wkPZc3PIeJ039jtJ3.png",
       "company_tags": [
         "listed"
       ],
@@ -10110,7 +10346,7 @@
       "skills": [],
       "posted_at": "2026-12-02T05:48:57",
       "first_seen_at": "2026-12-08T19:09:38.301234",
-      "last_seen_at": "2026-12-21T19:13:30.446650"
+      "last_seen_at": "2026-12-22T19:13:27.582879"
     },
     {
       "id": 1191044,
@@ -10157,14 +10393,14 @@
       ],
       "posted_at": "2026-12-02T05:41:08",
       "first_seen_at": "2026-12-03T19:14:45.044922",
-      "last_seen_at": "2026-12-21T20:48:23.996240"
+      "last_seen_at": "2026-12-22T20:44:27.745097"
     },
     {
       "id": 1189103,
       "title": "2027-财务管培生-北京",
       "company": "康龙化成（北京）新药技术股份有限公司",
       "brand": "康龙化成新药技术",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TSwl9ByUUa3VHFjr31EYi6.png",
       "company_tags": [
         "listed"
       ],
@@ -10219,14 +10455,14 @@
       ],
       "posted_at": "2026-12-02T02:17:21",
       "first_seen_at": "2026-12-03T18:04:33.652295",
-      "last_seen_at": "2026-12-21T20:23:16.617683"
+      "last_seen_at": "2026-12-22T20:17:52.920829"
     },
     {
       "id": 1183962,
       "title": "资金管培生",
       "company": "波克",
       "brand": "波克",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3v1YPf4Gvm031dr9Tk33adNK.png",
       "company_tags": [
         "unicorn"
       ],
@@ -10268,14 +10504,14 @@
       "skills": [],
       "posted_at": "2026-12-02T02:08:54.529000",
       "first_seen_at": "2026-12-03T16:04:36.460247",
-      "last_seen_at": "2026-12-21T19:05:09.768479"
+      "last_seen_at": "2026-12-22T19:03:13.398783"
     },
     {
       "id": 1183963,
       "title": "税务管培生",
       "company": "波克",
       "brand": "波克",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3v1YPf4Gvm031dr9Tk33adNK.png",
       "company_tags": [
         "unicorn"
       ],
@@ -10317,7 +10553,7 @@
       "skills": [],
       "posted_at": "2026-12-02T02:07:38.199000",
       "first_seen_at": "2026-12-03T16:04:36.460247",
-      "last_seen_at": "2026-12-21T19:05:09.768479"
+      "last_seen_at": "2026-12-22T19:03:13.398783"
     },
     {
       "id": 1185008,
@@ -10373,7 +10609,7 @@
       ],
       "posted_at": "2026-12-02T01:00:00",
       "first_seen_at": "2026-12-03T16:17:35.787808",
-      "last_seen_at": "2026-12-21T19:13:08.122422"
+      "last_seen_at": "2026-12-22T19:13:06.965699"
     },
     {
       "id": 1184190,
@@ -10428,7 +10664,7 @@
       ],
       "posted_at": "2026-12-02T01:00:00",
       "first_seen_at": "2026-12-03T16:06:09.315116",
-      "last_seen_at": "2026-12-21T19:07:10.902003"
+      "last_seen_at": "2026-12-22T19:07:02.115617"
     },
     {
       "id": 1186214,
@@ -10491,7 +10727,7 @@
       ],
       "posted_at": "2026-12-01T17:53:22.979000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-21T19:27:16.183705"
+      "last_seen_at": "2026-12-22T19:25:13.730560"
     },
     {
       "id": 1186212,
@@ -10555,7 +10791,7 @@
       ],
       "posted_at": "2026-12-01T17:50:56.659000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-21T19:27:16.183705"
+      "last_seen_at": "2026-12-22T19:25:13.730560"
     },
     {
       "id": 1186215,
@@ -10618,7 +10854,7 @@
       ],
       "posted_at": "2026-12-01T17:43:33.621000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-21T19:27:16.183705"
+      "last_seen_at": "2026-12-22T19:25:13.730560"
     },
     {
       "id": 1188535,
@@ -10672,14 +10908,14 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1184505,
       "title": "资金管理岗HZEXB/管理培训生",
       "company": "华润电力控股有限公司",
       "brand": "华润电力控股",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/43yOQt4jURt0W1oxi4zV8cp.png",
       "company_tags": [
         "soe",
         "listed"
@@ -10725,267 +10961,7 @@
       "skills": [],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:10:04.100402",
-      "last_seen_at": "2026-12-21T19:06:57.616740"
-    },
-    {
-      "id": 1184309,
-      "title": "审计岗",
-      "company": "南通中远海运川崎船舶工程有限公司",
-      "brand": "南通中远海运川崎船舶工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Q7dZobOOu42fhC193pZgMa.ico",
-      "company_tags": [
-        "soe",
-        "foreign"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229631065558352022",
-      "status": "open",
-      "cities": [
-        "南通"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南通"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "审计",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "审计、财务、法律、风险管理等复合知识体系",
-        "数据处理与分析能力",
-        "文字表达能力"
-      ],
-      "posted_at": "2026-12-01T16:00:00",
-      "first_seen_at": "2026-12-03T16:08:04.250065",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
-    },
-    {
-      "id": 1184200,
-      "title": "税务岗",
-      "company": "北京机电工程总体设计部",
-      "brand": "北京机电工程总体设计部",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2toONuLJI744gksym2QYbhF.ico",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229665926432165880",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "税务",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [
-        "经济学",
-        "经济学类",
-        "金融学类"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "经济学类、金融学类、税务类相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-01T16:00:00",
-      "first_seen_at": "2026-12-03T16:06:09.315116",
-      "last_seen_at": "2026-12-21T19:07:10.902003"
-    },
-    {
-      "id": 1186776,
-      "title": "中国原子能财务共享中心-资金结算岗(J31679)",
-      "company": "核工业理化工程研究院有限公司",
-      "brand": "核工业理化工程研究院",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://cnnc.zhiye.com/campus/detail?jobAdId=709f5e7a-f35a-4eab-b6ed-cdba2bd8a6cb",
-      "status": "open",
-      "cities": [
-        "天津"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "天津",
-          "city": "天津"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "结算会计",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": "财经相关专业，硕士及以上学历；",
-      "major_status": "required",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "组织管理、协调沟通能力",
-        "文字综合能力",
-        "大学英语六级考试"
-      ],
-      "posted_at": "2026-12-01T07:11:16",
-      "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
-    },
-    {
-      "id": 1186777,
-      "title": "中国原子能财务共享中心-会计核算岗(J31678)",
-      "company": "核工业理化工程研究院有限公司",
-      "brand": "核工业理化工程研究院",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://cnnc.zhiye.com/campus/detail?jobAdId=31ec61f6-0269-48cc-8029-da96e90934bf",
-      "status": "open",
-      "cities": [
-        "天津"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "天津",
-          "city": "天津"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "会计",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "管理学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "财经相关专业，硕士及以上学历；",
-      "major_status": "required",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "组织管理、协调沟通能力",
-        "文字综合能力",
-        "大学英语六级考试"
-      ],
-      "posted_at": "2026-12-01T07:09:57",
-      "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
-    },
-    {
-      "id": 1188937,
-      "title": "2027届财经校招-会计",
-      "company": "海大集团",
-      "brand": "海大集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3lrljh2tRL33lyABt3PKCC.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://haid1.zhiye.com/campus/detail?jobAdId=cb93e373-5443-42d2-a316-e689204e979c",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027届财经校招-会计",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-01T06:45:25",
-      "first_seen_at": "2026-12-03T18:01:42.351618",
-      "last_seen_at": "2026-12-21T21:24:53.728554"
+      "last_seen_at": "2026-12-22T19:06:41.941199"
     }
   ]
 }
