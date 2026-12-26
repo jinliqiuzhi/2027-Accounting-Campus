@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的财务方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **200** 个，每天自动更新。
 
-最近更新：**2026-12-25**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-26**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -30,20 +30,25 @@
 
 ## 目录
 
-- [会计](#会计)（58）
+- [会计](#会计)（59）
 - [审计](#审计)（24）
 - [总账会计](#总账会计)（19）
-- [财务分析/财务BP](#财务分析财务bp)（13）
-- [出纳](#出纳)（12）
+- [出纳](#出纳)（15）
+- [财务分析/财务BP](#财务分析财务bp)（12）
 - [结算会计](#结算会计)（9）
-- [资金管理](#资金管理)（8）
-- [成本会计](#成本会计)（6）
+- [资金管理](#资金管理)（6）
+- [成本会计](#成本会计)（5）
 - [其他](#其他)（51）
 
 ## 会计
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **北京建筑机械化研究院** | **[会计岗](https://jinliqiuzhi.com/jobs/1225419.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E4%BC%9A%E8%AE%A1)** | 廊坊 | 2026-12-25 | — |
+| **江铜集团** | **[会计](https://jinliqiuzhi.com/jobs/1226468.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E4%BC%9A%E8%AE%A1)** | 南昌 | 2026-12-25 | — |
+| **国能浚县生物发电** | **[财务岗](https://jinliqiuzhi.com/jobs/1225738.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E4%BC%9A%E8%AE%A1)** | 鹤壁 | 2026-12-25 | — |
+| ↳ | **[财务岗](https://jinliqiuzhi.com/jobs/1225683.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E4%BC%9A%E8%AE%A1)** | 鹤壁 | 2026-12-25 | — |
+| **中国化学工程第七建设** | **[财务管理（校招-海外岗）](https://jinliqiuzhi.com/jobs/1225408.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E4%BC%9A%E8%AE%A1)** | 成都 | 2026-12-25 | — |
 | **天津百望金赋科技** | **[财务会计（校招2026年毕业生）](https://jinliqiuzhi.com/jobs/1223878.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E4%BC%9A%E8%AE%A1)** | 天津 | 2026-12-24 | — |
 | **国能南部生物发电** | **[财务岗](https://jinliqiuzhi.com/jobs/1223954.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E4%BC%9A%E8%AE%A1)** | 南充 | 2026-12-24 | — |
 | ↳ | **[财务岗](https://jinliqiuzhi.com/jobs/1223912.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E4%BC%9A%E8%AE%A1)** | 南充 | 2026-12-24 | — |
@@ -98,10 +103,6 @@
 | **上海电力** | **[长兴燃机财务部财务管理](https://jinliqiuzhi.com/jobs/1197056.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E4%BC%9A%E8%AE%A1)** | 湖州 | 2026-12-07 | — |
 | **中建轨道电气化工程** | **[会计](https://jinliqiuzhi.com/jobs/1221836.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E4%BC%9A%E8%AE%A1)** | 北京 | 2026-12-07 | — |
 | **中交四航局总承包工程公司** | **[2027届校招四航局总承包财务管理岗](https://jinliqiuzhi.com/jobs/1194642.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E4%BC%9A%E8%AE%A1)** | — | 2026-12-07 | — |
-| **国家电投集团河北电力** | **[财务综合岗](https://jinliqiuzhi.com/jobs/1194803.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E4%BC%9A%E8%AE%A1)** | — | 2026-12-05 | — |
-| ↳ | **[财务综合岗](https://jinliqiuzhi.com/jobs/1194723.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E4%BC%9A%E8%AE%A1)** | — | 2026-12-05 | — |
-| **中邮建技术** | **[财务会计](https://jinliqiuzhi.com/jobs/1194680.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E4%BC%9A%E8%AE%A1)** | 南京 | 2026-12-04 | — |
-| **泰康人寿保险有限责任公司湖北分公司** | **[2027年校园招聘财务管理岗](https://jinliqiuzhi.com/jobs/1192755.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E4%BC%9A%E8%AE%A1)** | 武汉 | 2026-12-04 | — |
 
 ## 审计
 
@@ -156,6 +157,26 @@
 | **无锡市锡山区初心公益志愿服务社** | **[专职会计](https://jinliqiuzhi.com/jobs/1200886.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E6%80%BB%E8%B4%A6%E4%BC%9A%E8%AE%A1)** | 无锡 | 2026-12-08 | — |
 | **中海物业** | **[财务管理岗(J16151)](https://jinliqiuzhi.com/jobs/1196169.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E6%80%BB%E8%B4%A6%E4%BC%9A%E8%AE%A1)** | 北京 | 2026-12-07 | — |
 
+## 出纳
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **江铜集团** | **[出纳](https://jinliqiuzhi.com/jobs/1226469.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 南昌 | 2026-12-25 | — |
+| **凤台中电生物质发电** | **[财务岗](https://jinliqiuzhi.com/jobs/1225740.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 淮南 | 2026-12-24 | — |
+| ↳ | **[财务岗](https://jinliqiuzhi.com/jobs/1225685.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 淮南 | 2026-12-24 | — |
+| **国能蒙城生物发电** | **[财务管理岗位](https://jinliqiuzhi.com/jobs/1223952.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 亳州 | 2026-12-24 | — |
+| ↳ | **[财务管理岗位](https://jinliqiuzhi.com/jobs/1223908.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 亳州 | 2026-12-24 | — |
+| **石家庄市新世界房地产开发有限公司张家口威尼斯大酒店** | **[财务出纳](https://jinliqiuzhi.com/jobs/1218863.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 张家口 | 2026-12-21 | — |
+| **贵阳中电环保发电** | **[财务管理](https://jinliqiuzhi.com/jobs/1215450.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 贵阳 | 2026-12-18 | — |
+| ↳ | **[财务管理](https://jinliqiuzhi.com/jobs/1215364.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 贵阳 | 2026-12-18 | — |
+| ↳ | **[财务管理](https://jinliqiuzhi.com/jobs/1215334.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 贵阳 | 2026-12-18 | — |
+| **托里国电投发电** | **[出纳员](https://jinliqiuzhi.com/jobs/1215445.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 塔城 | 2026-12-17 | — |
+| ↳ | **[出纳员](https://jinliqiuzhi.com/jobs/1215359.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 塔城 | 2026-12-17 | — |
+| **霸州中电环保发电** | **[财务管理](https://jinliqiuzhi.com/jobs/1213666.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 廊坊 | 2026-12-17 | — |
+| ↳ | **[财务管理](https://jinliqiuzhi.com/jobs/1213621.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 廊坊 | 2026-12-17 | — |
+| ↳ | **[财务管理](https://jinliqiuzhi.com/jobs/1213583.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 廊坊 | 2026-12-17 | — |
+| **陕建股份** | **[出纳](https://jinliqiuzhi.com/jobs/1195736.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | — | 2026-12-07 | — |
+
 ## 财务分析/财务BP
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
@@ -172,24 +193,6 @@
 | **北京现代汽车** | **[财务管理(J13724)](https://jinliqiuzhi.com/jobs/1203592.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E8%B4%A2%E5%8A%A1%E5%88%86%E6%9E%90%2F%E8%B4%A2%E5%8A%A1BP)** | 北京 | 2026-12-10 | — |
 | **沃格光电** | **[经营分析师](https://jinliqiuzhi.com/jobs/1199742.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E8%B4%A2%E5%8A%A1%E5%88%86%E6%9E%90%2F%E8%B4%A2%E5%8A%A1BP)** | 天门 | 2026-12-09 | — |
 | **HITACHI ENERGY LTD.** | **[CP&O Management Trainee CN](https://jinliqiuzhi.com/jobs/1193104.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E8%B4%A2%E5%8A%A1%E5%88%86%E6%9E%90%2F%E8%B4%A2%E5%8A%A1BP)** | 厦门 | 2026-12-05 | — |
-| **青岛啤酒** | **[菁英计划（财务会计）(J13042)](https://jinliqiuzhi.com/jobs/1193684.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E8%B4%A2%E5%8A%A1%E5%88%86%E6%9E%90%2F%E8%B4%A2%E5%8A%A1BP)** | — | 2026-12-04 | — |
-
-## 出纳
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **国能蒙城生物发电** | **[财务管理岗位](https://jinliqiuzhi.com/jobs/1223952.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 亳州 | 2026-12-24 | — |
-| ↳ | **[财务管理岗位](https://jinliqiuzhi.com/jobs/1223908.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 亳州 | 2026-12-24 | — |
-| **石家庄市新世界房地产开发有限公司张家口威尼斯大酒店** | **[财务出纳](https://jinliqiuzhi.com/jobs/1218863.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 张家口 | 2026-12-21 | — |
-| **贵阳中电环保发电** | **[财务管理](https://jinliqiuzhi.com/jobs/1215450.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 贵阳 | 2026-12-18 | — |
-| ↳ | **[财务管理](https://jinliqiuzhi.com/jobs/1215364.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 贵阳 | 2026-12-18 | — |
-| ↳ | **[财务管理](https://jinliqiuzhi.com/jobs/1215334.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 贵阳 | 2026-12-18 | — |
-| **托里国电投发电** | **[出纳员](https://jinliqiuzhi.com/jobs/1215445.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 塔城 | 2026-12-17 | — |
-| ↳ | **[出纳员](https://jinliqiuzhi.com/jobs/1215359.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 塔城 | 2026-12-17 | — |
-| **霸州中电环保发电** | **[财务管理](https://jinliqiuzhi.com/jobs/1213666.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 廊坊 | 2026-12-17 | — |
-| ↳ | **[财务管理](https://jinliqiuzhi.com/jobs/1213621.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 廊坊 | 2026-12-17 | — |
-| ↳ | **[财务管理](https://jinliqiuzhi.com/jobs/1213583.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | 廊坊 | 2026-12-17 | — |
-| **陕建股份** | **[出纳](https://jinliqiuzhi.com/jobs/1195736.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E5%87%BA%E7%BA%B3)** | — | 2026-12-07 | — |
 
 ## 结算会计
 
@@ -215,8 +218,6 @@
 | **上海长江轮船** | **[财务管理（武汉）](https://jinliqiuzhi.com/jobs/1199470.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E8%B5%84%E9%87%91%E7%AE%A1%E7%90%86)** | 武汉 | 2026-12-09 | — |
 | ↳ | **[财务管理（舟山）](https://jinliqiuzhi.com/jobs/1199469.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E8%B5%84%E9%87%91%E7%AE%A1%E7%90%86)** | 舟山 | 2026-12-09 | — |
 | **中国平安** | **[27届财务管培生](https://jinliqiuzhi.com/jobs/1194460.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E8%B5%84%E9%87%91%E7%AE%A1%E7%90%86)** | 杭州 | 2026-12-07 | — |
-| **中铝财务** | **[资金计划与融资管理岗业务主管](https://jinliqiuzhi.com/jobs/1192061.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E8%B5%84%E9%87%91%E7%AE%A1%E7%90%86)** | 北京 | 2026-12-04 | — |
-| ↳ | **[资金计划与融资管理岗业务主管](https://jinliqiuzhi.com/jobs/1191854.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E8%B5%84%E9%87%91%E7%AE%A1%E7%90%86)** | 北京 | 2026-12-04 | — |
 
 ## 成本会计
 
@@ -227,7 +228,6 @@
 | **潍柴动力** | **[G-价值工程师(J12733)](https://jinliqiuzhi.com/jobs/1212948.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E6%88%90%E6%9C%AC%E4%BC%9A%E8%AE%A1)** | 潍坊 | 2026-12-16 | — |
 | **中国有研** | **[成本会计](https://jinliqiuzhi.com/jobs/1206205.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E6%88%90%E6%9C%AC%E4%BC%9A%E8%AE%A1)** | 德州 | 2026-12-14 | — |
 | **零跑汽车** | **[校招-成本助理工程师(J18605)](https://jinliqiuzhi.com/jobs/1205698.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E6%88%90%E6%9C%AC%E4%BC%9A%E8%AE%A1)** | 金华 | 2026-12-10 | — |
-| **中国旅游集团** | **[成本管理岗](https://jinliqiuzhi.com/jobs/1192827.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_accounting_campus&utm_content=%E6%88%90%E6%9C%AC%E4%BC%9A%E8%AE%A1)** | 中卫 | 2026-12-04 | — |
 
 ## 其他
 
